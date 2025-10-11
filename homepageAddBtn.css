@@ -1,0 +1,140 @@
+.main-container-home{
+    height:100vh;
+    width:100vw;
+    display:flex;
+    flex-direction:column;
+    padding-top:60px;
+}
+.header-container{
+    display:flex;
+    flex-direction:row;
+    align-items:space-between;
+    justify-content: space-between;
+    border:grey 1px solid ;
+    border-bottom:none;
+    border-radius:7px;
+    position:absolute;
+    bottom:0px;
+}
+.home-header-image-mobile{
+    width:24px;
+    height:24px;
+    margin:4px;
+}
+.items-headings-container{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+    padding:5px;
+    width:100%;
+    height:110px;
+}
+.item-name-container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+.item-group-name-image-selected{
+    height:54px;
+    width:54px;
+    background-color:#088C03;
+    border-radius:2px;
+}
+.item-group-name-image{
+    height:16px;
+    width:16px;
+    background-color:#45424269;
+   
+}
+.only-image-container-selected{
+    width:54px;
+    height:54px;
+    border-radius:8px;
+    background-color:#088C03;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+.only-image-container{
+    width:54px;
+    height:54px;
+    border-radius:8px;
+    background-color:#808080;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+.item-group-name{
+    font-size:12px;
+    color:#19191999;
+}
+.item-heading{
+    color:#191919;
+    font-size:16px;
+    font-weight:600;
+    font-family:sans-serif;
+}
+.category-row-conatiner{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+    align-items:center;
+}
+.view-all-description{
+    color:#088C03;
+    font-family:sans-serif;
+    font-size:12px;
+}
+.item-blocks-container{
+    display:flex;
+    flex-direction:row;
+    gap:20x;
+}
+.individual-item-container{
+    display:flex;
+    flex-direction:column;
+    width:160px;
+    height:187px;
+    margin:5px;
+    border:#D8D8D8 1px solid;
+    border-radius:16px;
+    padding:10px;
+}
+.item-image{
+    width:67.41px;
+    height:70px;
+    margin:auto;
+}
+.item-name{
+    font-size:14px;
+    font-family:sans-serif;
+    font-weight:500;
+    color:#191919;
+}
+.quantity{
+    color:#808080;
+    font-size:14px;
+    font-family:sans-serif;
+}
+.price-and-add-button-container{
+    display:flex;
+    flex-direction:row;
+    justify-content: space-between;
+    align-items:center;
+}
+.price-each-item{
+    color:#191919;
+    font-size:18px;
+    font-weight:600;
+}
+.add-button{
+    width:55px;
+    height:24px;
+    border:#088C03 1px solid;
+    border-radius:5px;
+    background-color: transparent;
+    color:#088C03;
+    font-size:12px;
+}
